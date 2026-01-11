@@ -1,0 +1,31 @@
+VISUALIZATION SUMMARY
+============================================================
+
+Total visualizations created: 21
+
+Generated files:
+  - beta_vae_kmeans_contingency.png
+  - beta_vae_kmeans_distribution.png
+  - beta_vae_kmeans_tsne.png
+  - beta_vae_kmeans_umap.png
+  - metrics_comparison.png
+  - pca_kmeans_contingency.png
+  - pca_kmeans_distribution.png
+  - pca_kmeans_tsne.png
+  - pca_kmeans_umap.png
+  - vae_agglomerative_contingency.png
+  - vae_agglomerative_distribution.png
+  - vae_agglomerative_tsne.png
+  - vae_agglomerative_umap.png
+  - vae_dbscan_contingency.png
+  - vae_dbscan_distribution.png
+  - vae_dbscan_tsne.png
+  - vae_dbscan_umap.png
+  - vae_kmeans_contingency.png
+  - vae_kmeans_distribution.png
+  - vae_kmeans_tsne.png
+  - vae_kmeans_umap.png
+
+============================================================
+All visualizations saved to Google Drive
+Location: /content/drive/MyDrive/VAE_Music_Clustering_Project/results/latent_visualization

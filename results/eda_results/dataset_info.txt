@@ -1,0 +1,11 @@
+SPOTIFY MILLION SONG DATASET - BASIC INFORMATION
+============================================================
+
+Total Songs: 57,650
+Total Features: 4
+
+Columns:
+  1. artist (object)
+  2. song (object)
+  3. link (object)
+  4. text (object)

@@ -1,0 +1,12 @@
+FEATURE TYPE BREAKDOWN
+============================================================
+
+Total Numeric Features: 0
+Total Non-Numeric Features: 4
+Audio Features for VAE: 0
+
+Non-Numeric Columns (Metadata):
+  - artist
+  - song
+  - link
+  - text

@@ -1,0 +1,644 @@
+artist,count
+Donna Summer,191
+Gordon Lightfoot,189
+Bob Dylan,188
+George Strait,188
+Loretta Lynn,187
+Alabama,187
+Cher,187
+Reba Mcentire,187
+Chaka Khan,186
+Dean Martin,186
+Neil Young,185
+Hank Williams Jr.,185
+Nazareth,184
+Indigo Girls,184
+America,184
+Cliff Richard,184
+Johnny Cash,183
+Kiss,183
+Chris Rea,182
+Bon Jovi,181
+Fleetwood Mac,180
+Dolly Parton,180
+Deep Purple,179
+Rolling Stones,179
+The Beatles,178
+Rod Stewart,178
+Roy Orbison,178
+Morrissey,177
+James Taylor,177
+Randy Travis,177
+Iggy Pop,177
+Michael W. Smith,176
+Michael Jackson,176
+Elton John,175
+Bruce Springsteen,175
+Dusty Springfield,175
+Rush,175
+Alice Cooper,174
+Moody Blues,174
+Air Supply,174
+Green Day,174
+Kenny Rogers,174
+Neil Diamond,173
+Kenny Chesney,173
+Red Hot Chili Peppers,173
+Emmylou Harris,173
+Kylie Minogue,172
+Hillsong,172
+Ramones,172
+Nick Cave,172
+Vince Gill,171
+Aerosmith,171
+Cheap Trick,170
+Bee Gees,170
+Kinks,170
+Kris Kristofferson,170
+Joni Mitchell,170
+John Prine,170
+Gary Numan,170
+Paul McCartney,169
+John Denver,168
+Uriah Heep,168
+Carly Simon,168
+Dave Matthews Band,168
+Elvis Presley,168
+Diana Ross,167
+Michael Bolton,167
+Scorpions,167
+Ray Charles,167
+Depeche Mode,167
+Marilyn Manson,166
+Robbie Williams,166
+Korn,166
+David Bowie,165
+Grateful Dead,165
+Pearl Jam,164
+Backstreet Boys,164
+Lou Reed,164
+Hillsong United,164
+Glee,164
+Jimmy Buffett,164
+Pet Shop Boys,164
+Ella Fitzgerald,163
+Phish,163
+Queen,163
+Who,163
+Conway Twitty,162
+Helloween,162
+Status Quo,162
+David Allan Coe,162
+Cyndi Lauper,161
+Tom T. Hall,160
+Hank Williams,160
+Marianne Faithfull,160
+Chicago,160
+Judas Priest,159
+Glen Campbell,159
+Mariah Carey,159
+Leann Rimes,158
+Britney Spears,158
+Hank Snow,158
+Nina Simone,158
+Bette Midler,158
+Bob Seger,158
+Counting Crows,158
+George Harrison,157
+Barbra Streisand,157
+Bing Crosby,157
+Ozzy Osbourne,157
+Kelly Clarkson,157
+Lenny Kravitz,156
+Paul Simon,156
+Iron Maiden,156
+Black Sabbath,156
+Metallica,155
+Natalie Cole,155
+Frank Sinatra,154
+Hollies,154
+Kate Bush,153
+Kenny Loggins,153
+Waylon Jennings,152
+John Mellencamp,152
+Eric Clapton,152
+Beach Boys,151
+Radiohead,150
+Journey,150
+Linda Ronstadt,150
+Billie Holiday,150
+Van Morrison,150
+Oasis,149
+Bonnie Raitt,149
+Marillion,149
+Beautiful South,149
+Nat King Cole,149
+The Monkees,148
+Willie Nelson,148
+Perry Como,148
+Electric Light Orchestra,148
+Tim McGraw,148
+Amy Grant,147
+Def Leppard,147
+Miley Cyrus,147
+Ne-Yo,146
+Olivia Newton-John,146
+Christina Aguilera,146
+Squeeze,146
+Elvis Costello,146
+Wanda Jackson,145
+Alison Krauss,145
+"Harry Connick, Jr.",145
+Chris Brown,145
+R. Kelly,145
+Lynyrd Skynyrd,144
+Modern Talking,144
+XTC,144
+Avril Lavigne,143
+NOFX,143
+Rihanna,143
+Eurythmics,142
+Foo Fighters,142
+Genesis,141
+Billy Joel,141
+Tom Jones,141
+UB40,140
+Christmas Songs,140
+INXS,140
+Stevie Wonder,139
+Jackson Browne,139
+Andy Williams,138
+Roxette,138
+Erasure,138
+Judy Garland,137
+Lady Gaga,137
+George Jones,137
+Luther Vandross,137
+Insane Clown Posse,136
+Blur,136
+Overkill,135
+Westlife,134
+Megadeth,133
+U2,133
+Tragically Hip,132
+ZZ Top,132
+Justin Bieber,131
+Hanson,129
+Louis Armstrong,129
+Eddie Cochran,128
+Jimi Hendrix,127
+Toto,127
+Chuck Berry,127
+Engelbert Humperdinck,125
+Lil Wayne,125
+Devo,125
+Nitty Gritty Dirt Band,125
+Linkin Park,125
+Everclear,123
+George Michael,122
+Heart,122
+Misfits,122
+Reo Speedwagon,122
+Lionel Richie,121
+Styx,121
+Richard Marx,121
+P!nk,120
+Coldplay,120
+Slayer,119
+Offspring,119
+Clash,118
+Incubus,118
+The Temptations,117
+Drake,117
+Usher,117
+Allman Brothers Band,116
+Planetshakers,116
+Leonard Cohen,116
+Celine Dion,116
+Fabolous,115
+Cat Stevens,114
+Phil Collins,114
+LL Cool J,113
+Point Of Grace,113
+Lana Del Rey,113
+ABBA,113
+Arlo Guthrie,113
+King Diamond,112
+Otis Redding,112
+W.A.S.P.,112
+Carpenters,112
+Michael Buble,112
+Tina Turner,112
+Rascal Flatts,111
+Kirk Franklin,111
+Pink Floyd,111
+Doobie Brothers,110
+Jennifer Lopez,110
+Keith Urban,110
+Tori Amos,110
+Maroon 5,110
+Faith Hill,109
+Thin Lizzy,109
+Steve Miller Band,109
+Yes,108
+Kirsty Maccoll,108
+Nine Inch Nails,108
+Mary Black,108
+Dan Fogelberg,108
+Janis Joplin,106
+Prince,106
+Yngwie Malmsteen,106
+Kanye West,106
+Weird Al Yankovic,106
+Pat Benatar,106
+Alphaville,105
+Norah Jones,105
+Warren Zevon,105
+Demi Lovato,105
+Patti Smith,104
+Nirvana,103
+Santana,103
+Whitesnake,103
+Oingo Boingo,103
+Van Halen,102
+Gloria Estefan,102
+Howard Jones,102
+Wishbone Ash,102
+Alan Parsons Project,102
+Regine Velasquez,101
+Jason Mraz,101
+Widespread Panic,100
+Kid Rock,100
+Ocean Colour Scene,100
+Pogues,100
+Our Lady Peace,99
+Frank Zappa,99
+New Order,99
+HIM,98
+Boney M.,98
+One Direction,98
+Ray Boltz,97
+Guided By Voices,97
+Neil Sedaka,97
+Ween,97
+Doors,97
+Dream Theater,97
+Kelly Family,97
+Fall Out Boy,97
+Poison,96
+Pretenders,96
+Peter Gabriel,96
+Alice In Chains,95
+Ufo,95
+Gino Vannelli,94
+Etta James,94
+Whitney Houston,93
+Matt Redman,93
+John Legend,93
+'n Sync,93
+Face To Face,93
+Great Big Sea,93
+Guns N' Roses,93
+Indiana Bible College,93
+Nickelback,92
+Lucky Dube,92
+Meat Loaf,92
+Queensryche,91
+Noa,90
+Townes Van Zandt,90
+Sting,90
+Venom,90
+Children,90
+Arrogant Worms,89
+Weezer,89
+Katy Perry,89
+Grand Funk Railroad,89
+Travis,88
+Madonna,88
+Nicki Minaj,88
+Patsy Cline,88
+Steely Dan,88
+Manowar,88
+Lloyd Cole,86
+Bob Marley,86
+Utopia,86
+The Jam,86
+Foreigner,86
+Procol Harum,86
+John Waite,86
+Leo Sayer,85
+Josh Groban,85
+Yoko Ono,85
+Garth Brooks,85
+Outkast,84
+Gucci Mane,84
+Religious Music,83
+Primus,83
+Violent Femmes,83
+Tracy Chapman,82
+Europe,82
+Nightwish,81
+Taylor Swift,81
+Train,81
+Ice Cube,80
+Enrique Iglesias,79
+O.A.R.,78
+Everlast,78
+Omd,78
+Sia,77
+Talking Heads,77
+Owl City,77
+Ellie Goulding,77
+Ian Hunter,77
+Evanescence,77
+Zebrahead,76
+Culture Club,76
+Crowded House,76
+Proclaimers,76
+Bread,75
+Peter Cetera,75
+The Killers,75
+Lea Salonga,74
+Supertramp,74
+Doris Day,74
+Old 97's,74
+Ace Of Base,74
+Harry Belafonte,73
+Cake,73
+Isley Brothers,73
+Pitbull,72
+Waterboys,72
+Natalie Imbruglia,72
+Soundgarden,72
+Yellowcard,72
+Faith No More,71
+Within Temptation,71
+Human League,71
+Snoop Dogg,71
+Judds,71
+Eminem,70
+Irving Berlin,70
+Bruno Mars,70
+Tom Waits,70
+Extreme,70
+Kim Wilde,70
+Adam Sandler,70
+Ingrid Michaelson,69
+J Cole,68
+Vanessa Williams,68
+Queens Of The Stone Age,68
+Nick Drake,67
+Don McLean,67
+Phineas And Ferb,67
+System Of A Down,67
+Smiths,67
+Used,67
+Tears For Fears,66
+Jim Croce,66
+Natalie Grant,65
+The White Stripes,64
+Roxy Music,64
+Rainbow,64
+Christy Moore,64
+Ziggy Marley,64
+Sublime,63
+Keith Green,63
+David Guetta,63
+John McDermott,63
+Stone Temple Pilots,62
+John Martyn,61
+Puff Daddy,61
+Vonda Shepard,61
+Ultravox,61
+Dire Straits,61
+Justin Timberlake,60
+Death,60
+Incognito,60
+Flo-Rida,59
+Opeth,59
+Fastball,59
+Wet Wet Wet,58
+Vertical Horizon,58
+Tim Buckley,58
+Young Jeezy,57
+Quiet Riot,57
+Yello,57
+Fiona Apple,56
+Hooverphonic,56
+Gary Valenciano,56
+Rick Astley,56
+Rage Against The Machine,55
+Z-Ro,54
+Olly Murs,54
+Horrible Histories,54
+You Am I,54
+Adele,54
+Whiskeytown,53
+Wu-Tang Clan,53
+Ed Sheeran,53
+Bosson,52
+Ariana Grande,51
+Utada Hikaru,51
+Verve,51
+Yeah Yeah Yeahs,50
+Virgin Steele,50
+Peter Tosh,50
+Queen Latifah,50
+Notorious B.I.G.,50
+Gloria Gaynor,49
+Joy Division,49
+Tiffany,49
+Lauryn Hill,48
+Cinderella,48
+Frankie Valli,48
+Selah,48
+Yolanda Adams,48
+Veruca Salt,48
+Velvet Underground,48
+Bob Rivers,48
+Bryan White,48
+Ten Years After,47
+Xzibit,47
+Yo La Tengo,47
+Kyla,46
+Don Henley,46
+Underoath,46
+Mazzy Star,46
+Freestyle,46
+Wyclef Jean,45
+Rammstein,44
+Selena Gomez,44
+King Crimson,44
+Creedence Clearwater Revival,43
+Unwritten Law,42
+Spandau Ballet,42
+Uncle Kracker,42
+Les Miserables,42
+Rem,42
+Queen Adreena,41
+Frankie Laine,41
+Eagles,41
+Matt Monro,41
+Imagine Dragons,41
+Ofra Haza,41
+Underworld,41
+Enya,40
+Uncle Tupelo,40
+Fatboy Slim,40
+Xavier Rudd,40
+Wiz Khalifa,40
+Erik Santos,40
+Unearth,39
+Free,39
+Don Moen,39
+Zoegirl,38
+Kari Jobe,38
+Faces,37
+Vybz Kartel,37
+Stone Roses,37
+Xscape,37
+Christina Perri,36
+Inna,36
+Out Of Eden,36
+OneRepublic,36
+Ugly Kid Joe,36
+Tool,36
+Quietdrive,36
+Raffi,36
+Little Mix,35
+Bill Withers,35
+Unseen,35
+Enigma,35
+Vanilla Ice,35
+Passenger,35
+Ying Yang Twins,35
+Starship,34
+Twenty One Pilots,33
+Idina Menzel,33
+Divine,33
+Men At Work,33
+Oliver,32
+The Script,32
+Annie,32
+Lata Mangeshkar,32
+Wilson Phillips,32
+Grease,31
+Zac Brown Band,31
+Freddie King,30
+Pharrell Williams,30
+Will Smith,30
+Zucchero,30
+Zao,30
+Zeromancer,30
+The Weeknd,29
+Savage Garden,29
+Wang Chung,28
+Frankie Goes To Hollywood,28
+Unkle,28
+Israel,28
+Louis Jordan,27
+Stevie Ray Vaughan,27
+Imperials,27
+Mud,26
+Xandria,25
+Andrea Bocelli,25
+Aiza Seguerra,25
+Quasi,25
+Xiu Xiu,25
+Zero 7,24
+Israel Houghton,24
+Wilson Pickett,24
+Happy Mondays,24
+Aled Jones,23
+Quarterflash,23
+Yazoo,23
+Tom Lehrer,23
+Housemartins,23
+Carol Banawa,23
+Il Divo,23
+X-Ray Spex,22
+Youth Of Today,22
+Yo Gotti,22
+Dewa 19,21
+Zox,21
+Zakk Wylde,21
+Wham!,21
+Orphaned Land,20
+Oscar Hammerstein,20
+Inside Out,20
+Sam Smith,20
+Zebra,20
+Quicksand,19
+Quincy Jones,19
+Youngbloodz,19
+Ariel Rivera,19
+Jose Mari Chan,19
+Iwan Fals,19
+Quincy Punx,18
+Fun.,18
+Barbie,18
+Mc Hammer,18
+High School Musical,18
+Halloween,18
+X,18
+Mark Ronson,18
+Vangelis,18
+Falco,18
+Cole Porter,17
+David Pomeranz,17
+Q-Tip,17
+Young Buck,17
+George Formby,17
+Fifth Harmony,17
+Iron Butterfly,17
+Ultramagnetic Mc's,16
+Imago,15
+Lorde,15
+Yusuf Islam,15
+Zayn Malik,15
+Quicksilver Messenger Service,15
+Migos,15
+The Broadways,14
+Yelawolf,14
+Zwan,14
+Vengaboys,13
+Little Walter,13
+Freddie Aguilar,13
+GMB,13
+YG,12
+U. D. O.,12
+X Japan,12
+Zornik,12
+Beauty And The Beast,12
+O-Zone,12
+Vera Lynn,12
+Side A,11
+Yukmouth,11
+Independence Day,11
+Walk The Moon,11
+Yonder Mountain String Band,10
+Quarashi,10
+Koes Plus,10
+Xentrix,9
+Next To Normal,9
+Yung Joc,9
+Joseph And The Amazing Technicolor Dreamcoat,8
+Qntal,8
+Yeng Constantino,8
+Young Dro,7
+X-Raided,7
+Gipsy Kings,5
+Van Der Graaf Generator,5
+Unknown,4
+Eppu Normaali,3
+Exo,3
+Various Artists,3
+Soundtracks,3
+Xavier Naidoo,3
+Exo-K,2
+Zazie,2
+Ungu,2
+U-Kiss,1
+Zoe,1
+Zed,1
+X-Treme,1

@@ -1,0 +1,48 @@
+EXPLORATORY DATA ANALYSIS REPORT
+Spotify Million Song Dataset
+======================================================================
+
+1. DATASET OVERVIEW
+----------------------------------------------------------------------
+Total Songs: 57,650
+Total Features: 4
+Numeric Features: 0
+Audio Features (for VAE): 0
+Non-Numeric Features: 4
+
+2. ARTIST STATISTICS
+----------------------------------------------------------------------
+Total Unique Artists: 643
+Most Prolific Artist: Donna Summer (191 songs)
+Average Songs per Artist: 89.66
+Median Songs per Artist: 86
+
+3. DATA QUALITY
+----------------------------------------------------------------------
+No missing values detected
+Infinite Values: N/A (no numeric audio features)
+
+4. FEATURE STATISTICS (Sample)
+----------------------------------------------------------------------
+No numeric audio features to summarize.
+
+5. PCA INSIGHTS
+----------------------------------------------------------------------
+PCA not performed (no numeric audio features found).
+
+6. KEY FINDINGS
+----------------------------------------------------------------------
+- Dataset contains text-based features (artist, song, link, text)
+- No numeric audio features found in this dataset version
+- No missing values, but dataset might have infinite values in other versions (handled in preprocessing)
+- Artist distribution is highly skewed (top artist has 191 songs)
+- No numeric features for dimensionality reduction or VAE training in this dataset version
+
+7. GENERATED FILES
+----------------------------------------------------------------------
+- dataset_info.txt: Basic dataset information
+- feature_types.txt: Feature type breakdown
+- Statistical summary, feature distributions, correlation heatmap, and PCA analysis files were not generated due to lack of numeric features.
+- artist_distribution.csv: Artist song counts
+- artist_distribution.png: Top artists visualization
+- EDA_Report.txt: This comprehensive report

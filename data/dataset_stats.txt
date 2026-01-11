@@ -1,0 +1,6 @@
+Dataset Statistics
+============================================================
+Total rows: 57650
+Total columns: 4
+Numeric columns: 0
+Object columns: 4
